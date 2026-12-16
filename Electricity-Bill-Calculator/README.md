@@ -71,6 +71,6 @@ Run:
 
 ## 👩‍💻 Author
 
-**Himaja Venkata Reddy**
+**Himaja VenkataReddy**
 
 GitHub: [HimajaVentakaReddy](https://github.com/HimajaVentakaReddy)

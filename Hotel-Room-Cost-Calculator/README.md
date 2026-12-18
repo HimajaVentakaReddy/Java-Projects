@@ -20,3 +20,5 @@ java -cp out HotelRoomCostCalculator
 Room type: Standard
 Nights: 2
 Total hotel cost: Rs. 3000.00
+
+Room type:Standard

@@ -23,3 +23,4 @@ Total hotel cost: Rs. 3000.00
 
 Room type:Standard
 Nights:3
+Total hotel cost: Rs. 45000.00

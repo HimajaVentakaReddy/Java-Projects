@@ -1,4 +1,4 @@
-# ?? Library Fine Calculator
+# Library Fine Calculator
 
 A simple Java program to calculate library fines based on the number of late days.
 

@@ -40,7 +40,7 @@ Water charges usually increase when consumption becomes higher. This application
 | Above 20 KL | 🔴 High Usage |
 
 ## 🧮 Bill Formula
-
+Using this Formula
 - Consumption Charge = Total of applicable slab charges
 - Total Bill = Consumption Charge + Service Charge
 

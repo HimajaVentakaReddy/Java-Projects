@@ -35,7 +35,7 @@ Run:
 
 `java -cp "Employee-Attendance-Tracker\out" EmployeeAttendanceTracker`
 
-## Requirements
+## Requirements to run the program
 
 - JDK 17 or later
 

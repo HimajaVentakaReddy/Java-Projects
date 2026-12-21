@@ -11,7 +11,7 @@ A beginner-friendly Java application that estimates electricity cost and alerts 
 ## Technologies
 Java, Scanner, if-else, arithmetic operations.
 
-## Run
+## Run to get output/ command for output
 ```powershell id="4g0e2d"
 javac -d out src/ElectricityUsageAlert.java
 java -cp out ElectricityUsageAlert

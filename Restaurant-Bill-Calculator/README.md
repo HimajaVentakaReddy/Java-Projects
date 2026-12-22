@@ -84,8 +84,7 @@ GST (5%)      : Rs. 33.75
 --------------------------------------
 Final Amount  : Rs. 708.75
 ======================================
-Thank you!
-Please visit again.
+Thank you! Please visit again.
 ```
 
 ## 👩‍💻 Author

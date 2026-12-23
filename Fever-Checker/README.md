@@ -24,7 +24,7 @@ A simple beginner-friendly Java program that checks body temperature and display
 - Scanner
 - If-else statements
 
-## ▶️ How to Run
+## ▶️ How to Run/Test
 
 ```text
 javac FeverChecker.java
